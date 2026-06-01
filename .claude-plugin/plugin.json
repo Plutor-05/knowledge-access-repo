@@ -1,0 +1,13 @@
+{
+  "name": "knowledge-access",
+  "description": "Academic and knowledge retrieval skill for Claude Code — CDP browser automation for Google Scholar, PubMed, arXiv, CNKI, and more",
+  "version": "1.0.0",
+  "author": {
+    "name": "Plutor-05"
+  },
+  "homepage": "https://github.com/Plutor-05/knowledge-access",
+  "repository": "https://github.com/Plutor-05/knowledge-access",
+  "license": "MIT",
+  "keywords": ["academic", "scholar", "research", "cdp", "browser", "pubmed", "arxiv", "cnki"],
+  "skills": ["./"]
+}

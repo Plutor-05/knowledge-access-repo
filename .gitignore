@@ -1,0 +1,4 @@
+config.env
+.claude/
+*.log
+.DS_Store
